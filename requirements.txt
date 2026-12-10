@@ -1,0 +1,13 @@
+Flask>=3.0.0
+flask-cors>=4.0.0
+requests>=2.31.0
+python-dotenv>=1.0.0
+
+# Camera & YOLOv8 object detection
+opencv-python-headless>=4.9.0
+ultralytics>=8.0.0
+
+# Optional Raspberry Pi hardware drivers (uncomment as needed):
+# pyserial>=3.5
+# RPi.GPIO>=0.7.1
+# adafruit-circuitpython-dht>=4.0.0
